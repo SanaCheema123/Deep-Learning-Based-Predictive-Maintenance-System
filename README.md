@@ -1,5 +1,9 @@
 # Deep Learning-Based Predictive Maintenance System
 
+
+https://github.com/user-attachments/assets/83633db8-6e83-407d-8c9d-be52eabee37c
+
+
 A local inference application and research codebase for estimating the remaining useful life (RUL) of simulated turbofan engines from historical sensor sequences in the NASA C-MAPSS FD001 and FD002 datasets. The project combines LSTM and temporal convolutional network (TCN) models with an XGBoost comparison model, a FastAPI service, and a React/TypeScript interface.
 
 > **Research prototype:** RUL outputs are model estimates in cycles, not guaranteed failure dates or operational maintenance instructions. The application analyzes uploaded historical data; it does not monitor aircraft or engines live.
