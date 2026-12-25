@@ -1,0 +1,53 @@
+{
+  "dataset": "FD002",
+  "window_length": 30,
+  "feature_order": [
+    "setting_1",
+    "setting_2",
+    "setting_3",
+    "sensor_1",
+    "sensor_2",
+    "sensor_3",
+    "sensor_4",
+    "sensor_5",
+    "sensor_6",
+    "sensor_7",
+    "sensor_8",
+    "sensor_9",
+    "sensor_10",
+    "sensor_11",
+    "sensor_12",
+    "sensor_13",
+    "sensor_14",
+    "sensor_15",
+    "sensor_16",
+    "sensor_17",
+    "sensor_18",
+    "sensor_19",
+    "sensor_20",
+    "sensor_21"
+  ],
+  "feature_count": 24,
+  "training_window_policy": "all cycle-ending windows, left-padded with first row when shorter than 30",
+  "official_test_policy": "one final 30-cycle window per engine; left-pad short engines with first row",
+  "official_test_rul_values_loaded": false,
+  "train_shape": [
+    43464,
+    30,
+    24
+  ],
+  "validation_shape": [
+    10295,
+    30,
+    24
+  ],
+  "test_shape": [
+    259,
+    30,
+    24
+  ],
+  "test_engine_ids_sorted": true,
+  "test_engine_count": 259,
+  "short_test_engines_padded": 6,
+  "target_cap": 125
+}

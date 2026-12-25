@@ -1,0 +1,20 @@
+{
+  "datasets": [
+    "FD001",
+    "FD002"
+  ],
+  "methods": {
+    "XGBoost": "native exact TreeSHAP",
+    "LSTM_TCN": "Integrated Gradients (training median trajectory baseline, 16 trapezoid steps)"
+  },
+  "global_explanation_samples": 64,
+  "xgboost_shap_samples": 512,
+  "individual_cases_per_model": 3,
+  "official_test_labels_used": false,
+  "fd001_tcn_models": [
+    "baseline",
+    "validation-selected"
+  ],
+  "fd001_feature_order_discrepancy": "actual sequence generator uses sensor_10 and omits sensor_20, unlike preprocessor metadata",
+  "comparison_scale": "within-model normalized attribution share; raw method magnitudes are not comparable"
+}

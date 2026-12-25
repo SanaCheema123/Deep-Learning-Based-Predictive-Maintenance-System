@@ -1,0 +1,13 @@
+{
+  "name": "tcn_h32_d0.1_lr0.001_b64_cap125_s42",
+  "hidden_channels": 32,
+  "dropout": 0.1,
+  "learning_rate": 0.001,
+  "batch_size": 64,
+  "target_cap": 125,
+  "seed": 42,
+  "epochs_completed": 20,
+  "validation_mae": 9.866835594177246,
+  "validation_rmse": 13.356536385192996,
+  "validation_r2": 0.897484540939331
+}

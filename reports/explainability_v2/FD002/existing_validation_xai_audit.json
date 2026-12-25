@@ -1,0 +1,6 @@
+{
+  "existing_validation_explanations": "reports/explainability/FD002",
+  "mapping_verified": true,
+  "validation_xai_regenerated": false,
+  "reason": "Existing feature metadata matches saved sequence order; only new v2 official-test explanations were required."
+}

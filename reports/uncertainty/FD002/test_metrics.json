@@ -1,0 +1,462 @@
+{
+  "LSTM": {
+    "held_out_test_interval_metrics": {
+      "50": {
+        "nominal_coverage": 0.5,
+        "empirical_coverage": 0.3281853281853282,
+        "mean_interval_width": 14.518537289759522,
+        "mean_interval_score": 63.791223345123285
+      },
+      "80": {
+        "nominal_coverage": 0.8,
+        "empirical_coverage": 0.5791505791505791,
+        "mean_interval_width": 30.524732256211593,
+        "mean_interval_score": 108.19405858001792
+      },
+      "90": {
+        "nominal_coverage": 0.9,
+        "empirical_coverage": 0.7335907335907336,
+        "mean_interval_width": 43.689201771836835,
+        "mean_interval_score": 147.67812868115942
+      }
+    },
+    "test_uncertainty_relationship": {
+      "spearman_uncertainty_absolute_error": 0.5844945124014892,
+      "error_detection_threshold_from_validation_abs_error_p75": 13.943523712158203,
+      "error_detection_auroc": 0.8066346035269454,
+      "risk_coverage_curve": [
+        {
+          "retained_fraction": 0.1,
+          "mae": 3.350854595807882
+        },
+        {
+          "retained_fraction": 0.2,
+          "mae": 3.60421964773765
+        },
+        {
+          "retained_fraction": 0.3,
+          "mae": 4.509508900397863
+        },
+        {
+          "retained_fraction": 0.4,
+          "mae": 6.9454221388926864
+        },
+        {
+          "retained_fraction": 0.5,
+          "mae": 8.875379180394685
+        },
+        {
+          "retained_fraction": 0.6,
+          "mae": 11.977540563008723
+        },
+        {
+          "retained_fraction": 0.7,
+          "mae": 14.233707783510393
+        },
+        {
+          "retained_fraction": 0.8,
+          "mae": 15.332243331074713
+        },
+        {
+          "retained_fraction": 0.9,
+          "mae": 16.927907302114697
+        },
+        {
+          "retained_fraction": 1.0,
+          "mae": 18.474732271916157
+        }
+      ],
+      "risk_coverage_area_trapezoid": 9.331872228099343
+    },
+    "point_prediction_metrics": {
+      "mae": 18.474732271916157
+    },
+    "calibration_source": "validation only; held-out test labels used only for these final metrics",
+    "frozen_calibration_sha256": "8413fef8bc8dfb1e0f30a68b9c62b4ae5e19cf9d4873a3a58c8503d0a39dc38e",
+    "method_details": {
+      "mc_passes": 50,
+      "seed": 42042,
+      "repeatable_exactly": true,
+      "stochastic_variation_confirmed": true
+    },
+    "test_input_metadata": {
+      "dataset": "FD002",
+      "window_length": 30,
+      "feature_order": [
+        "setting_1",
+        "setting_2",
+        "setting_3",
+        "sensor_1",
+        "sensor_2",
+        "sensor_3",
+        "sensor_4",
+        "sensor_5",
+        "sensor_6",
+        "sensor_7",
+        "sensor_8",
+        "sensor_9",
+        "sensor_10",
+        "sensor_11",
+        "sensor_12",
+        "sensor_13",
+        "sensor_14",
+        "sensor_15",
+        "sensor_16",
+        "sensor_17",
+        "sensor_18",
+        "sensor_19",
+        "sensor_20",
+        "sensor_21"
+      ],
+      "feature_count": 24,
+      "training_window_policy": "all cycle-ending windows, left-padded with first row when shorter than 30",
+      "official_test_policy": "one final 30-cycle window per engine; left-pad short engines with first row",
+      "official_test_rul_values_loaded": false,
+      "train_shape": [
+        43464,
+        30,
+        24
+      ],
+      "validation_shape": [
+        10295,
+        30,
+        24
+      ],
+      "test_shape": [
+        259,
+        30,
+        24
+      ],
+      "test_engine_ids_sorted": true,
+      "test_engine_count": 259,
+      "short_test_engines_padded": 6,
+      "target_cap": 125
+    },
+    "uncalibrated_reference_interval_metrics": {
+      "50": {
+        "nominal_coverage": 0.5,
+        "empirical_coverage": 0.16988416988416988,
+        "mean_interval_width": 6.807265636083242,
+        "mean_interval_score": 68.07196961406575
+      },
+      "80": {
+        "nominal_coverage": 0.8,
+        "empirical_coverage": 0.30115830115830117,
+        "mean_interval_width": 12.80696194392834,
+        "mean_interval_score": 142.34164292996456
+      },
+      "90": {
+        "nominal_coverage": 0.9,
+        "empirical_coverage": 0.38223938223938225,
+        "mean_interval_width": 16.1209562396681,
+        "mean_interval_score": 252.34147963940413
+      }
+    }
+  },
+  "TCN": {
+    "held_out_test_interval_metrics": {
+      "50": {
+        "nominal_coverage": 0.5,
+        "empirical_coverage": 0.49034749034749037,
+        "mean_interval_width": 21.368247844500793,
+        "mean_interval_score": 65.7546188754398
+      },
+      "80": {
+        "nominal_coverage": 0.8,
+        "empirical_coverage": 0.6833976833976834,
+        "mean_interval_width": 39.02522550612778,
+        "mean_interval_score": 114.38158180203094
+      },
+      "90": {
+        "nominal_coverage": 0.9,
+        "empirical_coverage": 0.7644787644787645,
+        "mean_interval_width": 51.13948747358771,
+        "mean_interval_score": 168.2225986200212
+      }
+    },
+    "test_uncertainty_relationship": {
+      "spearman_uncertainty_absolute_error": 0.33183981323516204,
+      "error_detection_threshold_from_validation_abs_error_p75": 18.106895217895513,
+      "error_detection_auroc": 0.6225509533201841,
+      "risk_coverage_curve": [
+        {
+          "retained_fraction": 0.1,
+          "mae": 3.394587483589466
+        },
+        {
+          "retained_fraction": 0.2,
+          "mae": 9.691233924077107
+        },
+        {
+          "retained_fraction": 0.3,
+          "mae": 13.558417685887749
+        },
+        {
+          "retained_fraction": 0.4,
+          "mae": 14.326095522963083
+        },
+        {
+          "retained_fraction": 0.5,
+          "mae": 15.632491498910463
+        },
+        {
+          "retained_fraction": 0.6,
+          "mae": 16.668298942584254
+        },
+        {
+          "retained_fraction": 0.7,
+          "mae": 17.342873149468346
+        },
+        {
+          "retained_fraction": 0.8,
+          "mae": 17.518321255697654
+        },
+        {
+          "retained_fraction": 0.9,
+          "mae": 18.539767576017947
+        },
+        {
+          "retained_fraction": 1.0,
+          "mae": 19.207983257908616
+        }
+      ],
+      "risk_coverage_area_trapezoid": 13.457878492635563
+    },
+    "point_prediction_metrics": {
+      "mae": 19.207983257908616
+    },
+    "calibration_source": "validation only; held-out test labels used only for these final metrics",
+    "frozen_calibration_sha256": "8413fef8bc8dfb1e0f30a68b9c62b4ae5e19cf9d4873a3a58c8503d0a39dc38e",
+    "method_details": {
+      "mc_passes": 50,
+      "seed": 42042,
+      "repeatable_exactly": true,
+      "stochastic_variation_confirmed": true
+    },
+    "test_input_metadata": {
+      "dataset": "FD002",
+      "window_length": 30,
+      "feature_order": [
+        "setting_1",
+        "setting_2",
+        "setting_3",
+        "sensor_1",
+        "sensor_2",
+        "sensor_3",
+        "sensor_4",
+        "sensor_5",
+        "sensor_6",
+        "sensor_7",
+        "sensor_8",
+        "sensor_9",
+        "sensor_10",
+        "sensor_11",
+        "sensor_12",
+        "sensor_13",
+        "sensor_14",
+        "sensor_15",
+        "sensor_16",
+        "sensor_17",
+        "sensor_18",
+        "sensor_19",
+        "sensor_20",
+        "sensor_21"
+      ],
+      "feature_count": 24,
+      "training_window_policy": "all cycle-ending windows, left-padded with first row when shorter than 30",
+      "official_test_policy": "one final 30-cycle window per engine; left-pad short engines with first row",
+      "official_test_rul_values_loaded": false,
+      "train_shape": [
+        43464,
+        30,
+        24
+      ],
+      "validation_shape": [
+        10295,
+        30,
+        24
+      ],
+      "test_shape": [
+        259,
+        30,
+        24
+      ],
+      "test_engine_ids_sorted": true,
+      "test_engine_count": 259,
+      "short_test_engines_padded": 6,
+      "target_cap": 125
+    },
+    "uncalibrated_reference_interval_metrics": {
+      "50": {
+        "nominal_coverage": 0.5,
+        "empirical_coverage": 0.1891891891891892,
+        "mean_interval_width": 7.746697663800597,
+        "mean_interval_score": 70.03117477985883
+      },
+      "80": {
+        "nominal_coverage": 0.8,
+        "empirical_coverage": 0.3474903474903475,
+        "mean_interval_width": 14.80811649823281,
+        "mean_interval_score": 145.40442547153785
+      },
+      "90": {
+        "nominal_coverage": 0.9,
+        "empirical_coverage": 0.416988416988417,
+        "mean_interval_width": 18.779283491985215,
+        "mean_interval_score": 257.87925199716716
+      }
+    }
+  },
+  "XGBoost": {
+    "held_out_test_interval_metrics": {
+      "50": {
+        "nominal_coverage": 0.5,
+        "empirical_coverage": 0.4247104247104247,
+        "mean_interval_width": 18.700018647400537,
+        "mean_interval_score": 60.85137897961375
+      },
+      "80": {
+        "nominal_coverage": 0.8,
+        "empirical_coverage": 0.61003861003861,
+        "mean_interval_width": 31.822029593570814,
+        "mean_interval_score": 108.21653062070881
+      },
+      "90": {
+        "nominal_coverage": 0.9,
+        "empirical_coverage": 0.7297297297297297,
+        "mean_interval_width": 43.90294155841437,
+        "mean_interval_score": 157.873713285699
+      }
+    },
+    "test_uncertainty_relationship": {
+      "spearman_uncertainty_absolute_error": 0.36511577751010427,
+      "error_detection_threshold_from_validation_abs_error_p75": 15.70654296875,
+      "error_detection_auroc": 0.6634847906325569,
+      "risk_coverage_curve": [
+        {
+          "retained_fraction": 0.1,
+          "mae": 7.188703876275283
+        },
+        {
+          "retained_fraction": 0.2,
+          "mae": 6.619242461828085
+        },
+        {
+          "retained_fraction": 0.3,
+          "mae": 8.42565476283049
+        },
+        {
+          "retained_fraction": 0.4,
+          "mae": 10.453785609740477
+        },
+        {
+          "retained_fraction": 0.5,
+          "mae": 11.998223677048315
+        },
+        {
+          "retained_fraction": 0.6,
+          "mae": 13.453727066516876
+        },
+        {
+          "retained_fraction": 0.7,
+          "mae": 15.098908878944732
+        },
+        {
+          "retained_fraction": 0.8,
+          "mae": 16.614897676385365
+        },
+        {
+          "retained_fraction": 0.9,
+          "mae": 16.987554064163795
+        },
+        {
+          "retained_fraction": 1.0,
+          "mae": 17.51914420091047
+        }
+      ],
+      "risk_coverage_area_trapezoid": 11.200591823605102
+    },
+    "point_prediction_metrics": {
+      "mae": 17.51914420091047
+    },
+    "calibration_source": "validation only; held-out test labels used only for these final metrics",
+    "frozen_calibration_sha256": "8413fef8bc8dfb1e0f30a68b9c62b4ae5e19cf9d4873a3a58c8503d0a39dc38e",
+    "method_details": {
+      "method": "K-nearest validation residual scale (K=30)",
+      "uncertainty_scale_assumption": "Nearby deterministic XGBoost predictions have locally comparable residual scale; not a probabilistic guarantee."
+    },
+    "test_input_metadata": {
+      "dataset": "FD002",
+      "window_length": 30,
+      "feature_order": [
+        "setting_1",
+        "setting_2",
+        "setting_3",
+        "sensor_1",
+        "sensor_2",
+        "sensor_3",
+        "sensor_4",
+        "sensor_5",
+        "sensor_6",
+        "sensor_7",
+        "sensor_8",
+        "sensor_9",
+        "sensor_10",
+        "sensor_11",
+        "sensor_12",
+        "sensor_13",
+        "sensor_14",
+        "sensor_15",
+        "sensor_16",
+        "sensor_17",
+        "sensor_18",
+        "sensor_19",
+        "sensor_20",
+        "sensor_21"
+      ],
+      "feature_count": 24,
+      "training_window_policy": "all cycle-ending windows, left-padded with first row when shorter than 30",
+      "official_test_policy": "one final 30-cycle window per engine; left-pad short engines with first row",
+      "official_test_rul_values_loaded": false,
+      "train_shape": [
+        43464,
+        30,
+        24
+      ],
+      "validation_shape": [
+        10295,
+        30,
+        24
+      ],
+      "test_shape": [
+        259,
+        30,
+        24
+      ],
+      "test_engine_ids_sorted": true,
+      "test_engine_count": 259,
+      "short_test_engines_padded": 6,
+      "target_cap": 125
+    },
+    "uncalibrated_reference_interval_metrics": {
+      "50": {
+        "nominal_coverage": 0.5,
+        "empirical_coverage": 0.4247104247104247,
+        "mean_interval_width": 18.758283516764518,
+        "mean_interval_score": 60.84453316456331
+      },
+      "80": {
+        "nominal_coverage": 0.8,
+        "empirical_coverage": 0.6447876447876448,
+        "mean_interval_width": 35.641323965878925,
+        "mean_interval_score": 105.30598829573093
+      },
+      "90": {
+        "nominal_coverage": 0.9,
+        "empirical_coverage": 0.7374517374517374,
+        "mean_interval_width": 45.745143992357605,
+        "mean_interval_score": 154.86950823971773
+      }
+    }
+  }
+}

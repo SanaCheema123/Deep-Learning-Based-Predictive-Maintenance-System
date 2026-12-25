@@ -1,0 +1,130 @@
+{
+  "calibration_factors": {
+    "50": 1.0491841215776128,
+    "80": 2.3982363269065847,
+    "90": 3.3139005570455975
+  },
+  "validation_interval_metrics": {
+    "50": {
+      "nominal_coverage": 0.5,
+      "empirical_coverage": 0.5002457002457003,
+      "mean_interval_width": 14.930925618581306,
+      "mean_interval_score": 33.13025723935419
+    },
+    "80": {
+      "nominal_coverage": 0.8,
+      "empirical_coverage": 0.8002457002457003,
+      "mean_interval_width": 34.12927004554653,
+      "mean_interval_score": 49.32475377025356
+    },
+    "90": {
+      "nominal_coverage": 0.9,
+      "empirical_coverage": 0.9002457002457003,
+      "mean_interval_width": 47.1600758217944,
+      "mean_interval_score": 58.97141832391383
+    }
+  },
+  "error_threshold_p75": 13.710690689086913,
+  "validation_uncertainty_relationship": {
+    "spearman_uncertainty_absolute_error": 0.14737370057953655,
+    "error_detection_threshold_from_validation_abs_error_p75": 13.710690689086913,
+    "error_detection_auroc": 0.5957734565501188,
+    "risk_coverage_curve": [
+      {
+        "retained_fraction": 0.1,
+        "mae": 5.749453709087442
+      },
+      {
+        "retained_fraction": 0.2,
+        "mae": 7.190001295869415
+      },
+      {
+        "retained_fraction": 0.3,
+        "mae": 7.9143521676251
+      },
+      {
+        "retained_fraction": 0.4,
+        "mae": 8.381341865043675
+      },
+      {
+        "retained_fraction": 0.5,
+        "mae": 8.651576436349742
+      },
+      {
+        "retained_fraction": 0.6,
+        "mae": 8.885491046964098
+      },
+      {
+        "retained_fraction": 0.7,
+        "mae": 9.130355544735481
+      },
+      {
+        "retained_fraction": 0.8,
+        "mae": 9.337261340560286
+      },
+      {
+        "retained_fraction": 0.9,
+        "mae": 9.587718741984892
+      },
+      {
+        "retained_fraction": 1.0,
+        "mae": 9.987150870541683
+      }
+    ],
+    "risk_coverage_area_trapezoid": 7.6946400728947255
+  },
+  "model_method_details": {
+    "mc_passes": 50,
+    "seed": 42042,
+    "repeatable_exactly": true,
+    "stochastic_variation_confirmed": true,
+    "active_dropout_layers": 8,
+    "batch_norm_layers": 0,
+    "mean_draw_std": 7.115493511343995,
+    "max_draw_std": 13.996802509565091
+  },
+  "uncertainty_scale_definition": "MC predictive standard deviation",
+  "dataset": "FD001",
+  "model": "TCN selected",
+  "checkpoint": "experiments/tcn/tcn_h32_d0.1_lr0.001_b64_cap125_s42/best.pt",
+  "checkpoint_sha256": "cf39a8c6bdd2a16bc3fad03638f81ce998661455a11bae2454c7764da2574a05",
+  "validation_samples": 4070,
+  "validation_engine_count": 20,
+  "calibration_uses_validation_only": true,
+  "official_test_labels_loaded": false,
+  "checkpoint_details": {
+    "config": {
+      "hidden_channels": 32,
+      "num_levels": 4,
+      "kernel_size": 3,
+      "dropout": 0.1,
+      "learning_rate": 0.001,
+      "batch_size": 64,
+      "target_cap": 125,
+      "seed": 42
+    },
+    "active_dropout_layers": 8,
+    "dropout_probability": 0.1,
+    "batch_norm_layers": 0
+  },
+  "uncalibrated_reference_interval_metrics": {
+    "50": {
+      "nominal_coverage": 0.5,
+      "empirical_coverage": 0.3402948402948403,
+      "mean_interval_width": 9.409401383296718,
+      "mean_interval_score": 33.98244001206002
+    },
+    "80": {
+      "nominal_coverage": 0.8,
+      "empirical_coverage": 0.5611793611793612,
+      "mean_interval_width": 17.588150193231403,
+      "mean_interval_score": 57.38572872982418
+    },
+    "90": {
+      "nominal_coverage": 0.9,
+      "empirical_coverage": 0.6528255528255529,
+      "mean_interval_width": 22.23283488733323,
+      "mean_interval_score": 84.30963841791383
+    }
+  }
+}

@@ -1,0 +1,124 @@
+dataset,model,model_family,feature,raw_importance,sensor_share_pct,rank_within_model_sensors,importance_source
+FD001,LSTM,LSTM,sensor_11,0.91090894,12.612039142229204,1,new v2 validation attribution
+FD001,LSTM,LSTM,sensor_13,0.68854386,9.533271364601587,2,new v2 validation attribution
+FD001,LSTM,LSTM,sensor_14,0.6569339,9.095613948697533,3,new v2 validation attribution
+FD001,LSTM,LSTM,sensor_4,0.6137684,8.497963676877944,4,new v2 validation attribution
+FD001,LSTM,LSTM,sensor_7,0.6053966,8.38205146583859,5,new v2 validation attribution
+FD001,LSTM,LSTM,sensor_9,0.6020324,8.335472252243115,6,new v2 validation attribution
+FD001,LSTM,LSTM,sensor_8,0.56155676,7.775064582968535,7,new v2 validation attribution
+FD001,LSTM,LSTM,sensor_2,0.5202804,7.203570501497841,8,new v2 validation attribution
+FD001,LSTM,LSTM,sensor_12,0.48941633,6.776240346050577,9,new v2 validation attribution
+FD001,LSTM,LSTM,sensor_15,0.45048442,6.237206474232671,10,new v2 validation attribution
+FD001,LSTM,LSTM,sensor_21,0.41641992,5.765564591608853,11,new v2 validation attribution
+FD001,LSTM,LSTM,sensor_17,0.34916168,4.834336981176743,12,new v2 validation attribution
+FD001,LSTM,LSTM,sensor_3,0.33231273,4.601053929958185,13,new v2 validation attribution
+FD001,LSTM,LSTM,sensor_6,0.02531865,0.3505507420186275,14,new v2 validation attribution
+FD001,LSTM,LSTM,sensor_10,0.0,0.0,15,new v2 validation attribution
+FD001,XGBoost,XGBoost,sensor_11,13.720018703490496,24.835300778653792,1,new v2 validation attribution
+FD001,XGBoost,XGBoost,sensor_4,6.532269618939608,11.824392098850009,2,new v2 validation attribution
+FD001,XGBoost,XGBoost,sensor_9,4.815454995259643,8.716698991300827,3,new v2 validation attribution
+FD001,XGBoost,XGBoost,sensor_3,4.298834658227861,7.781538352249394,4,new v2 validation attribution
+FD001,XGBoost,XGBoost,sensor_14,4.072051391005516,7.371026473603058,5,new v2 validation attribution
+FD001,XGBoost,XGBoost,sensor_21,3.9581734669482103,7.1648902753125725,6,new v2 validation attribution
+FD001,XGBoost,XGBoost,sensor_12,3.32689605653286,6.022183060311015,7,new v2 validation attribution
+FD001,XGBoost,XGBoost,sensor_15,2.883284299634397,5.21917895006753,8,new v2 validation attribution
+FD001,XGBoost,XGBoost,sensor_7,2.6256098384037614,4.752749356497636,9,new v2 validation attribution
+FD001,XGBoost,XGBoost,sensor_8,2.5510254241962684,4.617740330615511,10,new v2 validation attribution
+FD001,XGBoost,XGBoost,sensor_17,2.239904391404707,4.054564390776736,11,new v2 validation attribution
+FD001,XGBoost,XGBoost,sensor_13,2.225850621587597,4.029124950202715,12,new v2 validation attribution
+FD001,XGBoost,XGBoost,sensor_2,1.9721308606676757,3.56985395997212,13,new v2 validation attribution
+FD001,XGBoost,XGBoost,sensor_6,0.02251637540757656,0.04075803158708388,14,new v2 validation attribution
+FD001,XGBoost,XGBoost,sensor_10,0.0,0.0,15,new v2 validation attribution
+FD001,TCN baseline,TCN,sensor_12,0.40736562,10.416025928354637,1,new v2 validation attribution
+FD001,TCN baseline,TCN,sensor_14,0.36711589,9.386871255730881,2,new v2 validation attribution
+FD001,TCN baseline,TCN,sensor_15,0.30633742,7.832812473338483,3,new v2 validation attribution
+FD001,TCN baseline,TCN,sensor_9,0.30476075,7.792498232778715,4,new v2 validation attribution
+FD001,TCN baseline,TCN,sensor_13,0.30389205,7.77028624119248,5,new v2 validation attribution
+FD001,TCN baseline,TCN,sensor_3,0.3002801,7.677931454718547,6,new v2 validation attribution
+FD001,TCN baseline,TCN,sensor_8,0.29917532,7.649683078910281,7,new v2 validation attribution
+FD001,TCN baseline,TCN,sensor_7,0.2909492,7.439347510558301,8,new v2 validation attribution
+FD001,TCN baseline,TCN,sensor_11,0.27375463,6.9996955660792635,9,new v2 validation attribution
+FD001,TCN baseline,TCN,sensor_4,0.2708251,6.92478973470868,10,new v2 validation attribution
+FD001,TCN baseline,TCN,sensor_17,0.2690441,6.879250933033666,11,new v2 validation attribution
+FD001,TCN baseline,TCN,sensor_2,0.25834772,6.605752714358427,12,new v2 validation attribution
+FD001,TCN baseline,TCN,sensor_21,0.23684914,6.056050540908429,13,new v2 validation attribution
+FD001,TCN baseline,TCN,sensor_6,0.022253478,0.569004335329205,14,new v2 validation attribution
+FD001,TCN baseline,TCN,sensor_10,0.0,0.0,15,new v2 validation attribution
+FD001,TCN selected,TCN,sensor_14,0.56934893,10.144445186809811,1,new v2 validation attribution
+FD001,TCN selected,TCN,sensor_12,0.53536385,9.538911808132264,2,new v2 validation attribution
+FD001,TCN selected,TCN,sensor_8,0.50722706,9.037581061997765,3,new v2 validation attribution
+FD001,TCN selected,TCN,sensor_13,0.50268435,8.956640763059164,4,new v2 validation attribution
+FD001,TCN selected,TCN,sensor_11,0.47259977,8.420605026980422,5,new v2 validation attribution
+FD001,TCN selected,TCN,sensor_15,0.4632251,8.253570681347366,6,new v2 validation attribution
+FD001,TCN selected,TCN,sensor_9,0.4614565,8.222058431456263,7,new v2 validation attribution
+FD001,TCN selected,TCN,sensor_4,0.45172247,8.048621144445358,8,new v2 validation attribution
+FD001,TCN selected,TCN,sensor_2,0.4306355,7.6729014406761715,9,new v2 validation attribution
+FD001,TCN selected,TCN,sensor_7,0.3432007,6.115021045573508,10,new v2 validation attribution
+FD001,TCN selected,TCN,sensor_21,0.29391968,5.236950358516841,11,new v2 validation attribution
+FD001,TCN selected,TCN,sensor_3,0.29368573,5.232781925370837,12,new v2 validation attribution
+FD001,TCN selected,TCN,sensor_17,0.2632514,4.6905144752813435,13,new v2 validation attribution
+FD001,TCN selected,TCN,sensor_6,0.024099546,0.42939665035288926,14,new v2 validation attribution
+FD001,TCN selected,TCN,sensor_10,0.0,0.0,15,new v2 validation attribution
+FD002,LSTM,LSTM,sensor_11,1.6193405,18.964659237373198,1,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_4,1.067839,12.50583355099027,2,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_15,0.97939783,11.470068280125622,3,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_2,0.5446417,6.378488185136876,4,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_9,0.5204219,6.094841692137207,5,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_7,0.51653403,6.049309495721934,6,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_17,0.5040257,5.9028200970571,7,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_13,0.44872496,5.2551739166061235,8,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_12,0.4313104,5.051225953735566,9,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_3,0.38372862,4.493979195806855,10,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_8,0.3372359,3.9494867979333947,11,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_6,0.27880925,3.265231999371098,12,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_21,0.26986164,3.1604434298028616,13,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_20,0.25160542,2.946638494236489,14,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_14,0.24891867,2.915173031471856,15,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_16,0.08194181,0.959649007693922,16,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_10,0.054389782,0.6369776347994843,17,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_1,1.1392971e-14,1.3342704188296097e-13,18,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_19,1.5375379e-15,1.8006640566357963e-14,19,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_5,4.1149906e-16,4.819208467520813e-15,20,audited existing v1 validation attribution
+FD002,LSTM,LSTM,sensor_18,0.0,0.0,21,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_11,16.989433005452156,28.139740217988752,1,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_15,7.365404933691025,12.199381896255465,2,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_4,5.933946299715899,9.828444968582225,3,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_2,3.970144185004756,6.575783073993129,4,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_8,3.904913288541138,6.467740593700605,5,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_9,3.776814414653927,6.255569355717194,6,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_13,3.774400634691119,6.251571391743057,7,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_17,2.5845550659578294,4.280820208172951,8,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_14,2.5516209374181926,4.22627113516305,9,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_3,2.0603499355493113,3.4125748590845615,10,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_12,1.8075349905120675,2.9938353476311708,11,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_7,1.5716714521986432,2.6031725931469314,12,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_21,1.290869735123124,2.13807835670393,13,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_20,1.0474394783377647,1.7348827830235127,14,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_6,0.8365275519317947,1.385547592376778,15,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_1,0.29112173274188535,0.4821873648483998,16,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_10,0.2885780713913846,0.4779742772437305,17,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_16,0.18782797374296933,0.3111010464623627,18,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_5,0.11881086205903557,0.1967874261809468,19,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_19,0.023265904164873064,0.0385355119812444,20,audited existing v1 validation attribution
+FD002,XGBoost,XGBoost,sensor_18,0.0,0.0,21,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_11,0.86544967,15.722469289727,1,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_4,0.5985409,10.873585426285459,2,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_15,0.5564895,10.10964516724067,3,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_12,0.37084788,6.737127075755155,4,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_17,0.36985207,6.719036373677235,5,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_7,0.33171502,6.026207410641428,6,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_2,0.3267455,5.935927030056519,7,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_3,0.31727168,5.7638178373793725,8,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_9,0.30394375,5.521691717993792,9,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_21,0.2537433,4.609709125805068,10,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_20,0.24751154,4.496497857007717,11,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_6,0.22079147,4.011079126656412,12,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_8,0.20399694,3.7059759053906407,13,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_13,0.19967157,3.6273976825903405,14,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_14,0.18106732,3.28941760191921,15,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_16,0.083064415,1.5090163636051057,16,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_10,0.07383785,1.3413990082686942,17,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_1,8.00571e-15,1.4543830101346083e-13,18,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_5,7.520342e-16,1.3662070741010753e-14,19,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_19,4.5321747e-16,8.23352067791853e-15,20,audited existing v1 validation attribution
+FD002,TCN,TCN,sensor_18,0.0,0.0,21,audited existing v1 validation attribution

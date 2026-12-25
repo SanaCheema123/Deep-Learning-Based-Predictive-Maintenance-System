@@ -1,0 +1,3 @@
+﻿Predictive Maintenance System - QA Test
+This is an intentionally unsupported TXT file.
+This file is created to test non-CSV upload validation.

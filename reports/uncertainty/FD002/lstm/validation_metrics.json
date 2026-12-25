@@ -1,0 +1,134 @@
+{
+  "calibration_factors": {
+    "50": 1.4070326994839248,
+    "80": 2.958238531217274,
+    "90": 4.234044675470448
+  },
+  "validation_interval_metrics": {
+    "50": {
+      "nominal_coverage": 0.5,
+      "empirical_coverage": 0.5000485672656629,
+      "mean_interval_width": 16.270440014153355,
+      "mean_interval_score": 35.26311625505986
+    },
+    "80": {
+      "nominal_coverage": 0.8,
+      "empirical_coverage": 0.8000971345313259,
+      "mean_interval_width": 34.208048318551306,
+      "mean_interval_score": 54.354930388163204
+    },
+    "90": {
+      "nominal_coverage": 0.9,
+      "empirical_coverage": 0.9001457017969888,
+      "mean_interval_width": 48.961029786127156,
+      "mean_interval_score": 68.59499722785935
+    }
+  },
+  "error_threshold_p75": 13.943523712158203,
+  "validation_uncertainty_relationship": {
+    "spearman_uncertainty_absolute_error": 0.2970028825875529,
+    "error_detection_threshold_from_validation_abs_error_p75": 13.943523712158203,
+    "error_detection_auroc": 0.5417078640106746,
+    "risk_coverage_curve": [
+      {
+        "retained_fraction": 0.1,
+        "mae": 3.300775089964126
+      },
+      {
+        "retained_fraction": 0.2,
+        "mae": 4.904111565358434
+      },
+      {
+        "retained_fraction": 0.3,
+        "mae": 7.078402633318511
+      },
+      {
+        "retained_fraction": 0.4,
+        "mae": 9.269330042558657
+      },
+      {
+        "retained_fraction": 0.5,
+        "mae": 10.464834535059165
+      },
+      {
+        "retained_fraction": 0.6,
+        "mae": 11.025766643703765
+      },
+      {
+        "retained_fraction": 0.7,
+        "mae": 11.224872332524539
+      },
+      {
+        "retained_fraction": 0.8,
+        "mae": 11.343349928361604
+      },
+      {
+        "retained_fraction": 0.9,
+        "mae": 11.397397255158669
+      },
+      {
+        "retained_fraction": 1.0,
+        "mae": 11.373971539282117
+      }
+    ],
+    "risk_coverage_area_trapezoid": 8.404543825066646
+  },
+  "model_method_details": {
+    "mc_passes": 50,
+    "seed": 42042,
+    "repeatable_exactly": true,
+    "stochastic_variation_confirmed": true,
+    "active_dropout_layers": 1,
+    "batch_norm_layers": 0,
+    "mean_draw_std": 5.781827252529763,
+    "max_draw_std": 9.979902459194786
+  },
+  "uncertainty_scale_definition": "MC predictive standard deviation",
+  "dataset": "FD002",
+  "model": "LSTM",
+  "checkpoint": "models/FD002/lstm/best.pt",
+  "checkpoint_sha256": "81f27527d9de875385ca2ade6a1c220b2ac67f0a2ac9039bb95d0d25ff42bd3b",
+  "validation_samples": 10295,
+  "validation_engine_count": 52,
+  "calibration_uses_validation_only": true,
+  "official_test_labels_loaded": false,
+  "checkpoint_details": {
+    "config": {
+      "dataset": "FD002",
+      "input_features": 24,
+      "sequence_length": 30,
+      "hidden_size": 64,
+      "num_layers": 1,
+      "dropout": 0.2,
+      "learning_rate": 0.001,
+      "batch_size": 128,
+      "max_epochs": 50,
+      "patience": 8,
+      "seed": 42,
+      "selection_metric": "validation_mse"
+    },
+    "active_dropout_layers": 1,
+    "dropout_probability": 0.2,
+    "batch_norm_layers": 0
+  },
+  "uncalibrated_reference_interval_metrics": {
+    "50": {
+      "nominal_coverage": 0.5,
+      "empirical_coverage": 0.13511413307430792,
+      "mean_interval_width": 7.647530698305834,
+      "mean_interval_score": 38.679654060079095
+    },
+    "80": {
+      "nominal_coverage": 0.8,
+      "empirical_coverage": 0.411073336571151,
+      "mean_interval_width": 14.30795218567816,
+      "mean_interval_score": 67.25125708709301
+    },
+    "90": {
+      "nominal_coverage": 0.9,
+      "empirical_coverage": 0.5414278776104905,
+      "mean_interval_width": 18.02511001905693,
+      "mean_interval_score": 105.40566377530233
+    }
+  }
+}

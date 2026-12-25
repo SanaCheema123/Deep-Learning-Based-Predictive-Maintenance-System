@@ -1,0 +1,10 @@
+{
+  "split": "validation",
+  "samples": 10295,
+  "mae": 10.966217994689941,
+  "rmse": 15.395872261435196,
+  "r2": 0.8642265796661377,
+  "nasa_phm_score": 64339.9375,
+  "best_iteration": 266,
+  "checkpoint": "models\\FD002\\xgboost\\best.json"
+}

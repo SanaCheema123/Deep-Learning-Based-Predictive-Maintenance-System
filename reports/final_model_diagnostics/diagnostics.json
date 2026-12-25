@@ -1,0 +1,338 @@
+{
+  "prediction_files": {
+    "LSTM": "reports\\fd001_official_test_predictions.csv",
+    "XGBoost": "reports\\xgboost_official_test_predictions.csv",
+    "Baseline TCN": "reports\\tcn_official_test_predictions.csv",
+    "Selected TCN": "reports\\tcn_selected_official_test\\predictions.csv"
+  },
+  "rows": {
+    "LSTM": 100,
+    "XGBoost": 100,
+    "Baseline TCN": 100,
+    "Selected TCN": 100
+  },
+  "same_engine_id_order": {
+    "LSTM": true,
+    "XGBoost": true,
+    "Baseline TCN": true,
+    "Selected TCN": true
+  },
+  "same_actual_rul": {
+    "LSTM": true,
+    "XGBoost": true,
+    "Baseline TCN": true,
+    "Selected TCN": true
+  },
+  "same_metrics_recomputed": {
+    "LSTM": true,
+    "XGBoost": true,
+    "Baseline TCN": true,
+    "Selected TCN": true
+  },
+  "model_metrics": {
+    "LSTM": {
+      "mae": 24.329262497000006,
+      "bias_pred_minus_actual": 12.428905122999998,
+      "residual_std_population": 28.491693167629577,
+      "overprediction_count": 68,
+      "underprediction_count": 32,
+      "exact_prediction_count": 0,
+      "actual_distribution": {
+        "count": 100,
+        "mean": 75.52,
+        "std_population": 41.555620558475596,
+        "min": 7.0,
+        "p25": 32.75,
+        "median": 86.0,
+        "p75": 112.25,
+        "max": 145.0
+      },
+      "predicted_distribution": {
+        "count": 100,
+        "mean": 87.94890512299999,
+        "std_population": 29.809116000318255,
+        "min": 7.7489333,
+        "p25": 65.31799875,
+        "median": 98.6252225,
+        "p75": 115.3031525,
+        "max": 118.93236
+      },
+      "prediction_min_below_zero_count": 0,
+      "prediction_above_125_count": 0
+    },
+    "XGBoost": {
+      "mae": 25.507994660000005,
+      "bias_pred_minus_actual": 4.9439712600000005,
+      "residual_std_population": 30.705204807781136,
+      "overprediction_count": 52,
+      "underprediction_count": 48,
+      "exact_prediction_count": 0,
+      "actual_distribution": {
+        "count": 100,
+        "mean": 75.52,
+        "std_population": 41.555620558475596,
+        "min": 7.0,
+        "p25": 32.75,
+        "median": 86.0,
+        "p75": 112.25,
+        "max": 145.0
+      },
+      "predicted_distribution": {
+        "count": 100,
+        "mean": 80.46397126000001,
+        "std_population": 19.121957044648592,
+        "min": 35.80909,
+        "p25": 64.7463925,
+        "median": 85.05184,
+        "p75": 92.15826625,
+        "max": 112.883736
+      },
+      "prediction_min_below_zero_count": 0,
+      "prediction_above_125_count": 0
+    },
+    "Baseline TCN": {
+      "mae": 40.01376559,
+      "bias_pred_minus_actual": -31.43915301,
+      "residual_std_population": 36.1285280493796,
+      "overprediction_count": 23,
+      "underprediction_count": 77,
+      "exact_prediction_count": 0,
+      "actual_distribution": {
+        "count": 100,
+        "mean": 75.52,
+        "std_population": 41.555620558475596,
+        "min": 7.0,
+        "p25": 32.75,
+        "median": 86.0,
+        "p75": 112.25,
+        "max": 145.0
+      },
+      "predicted_distribution": {
+        "count": 100,
+        "mean": 44.08084699,
+        "std_population": 12.519347277921831,
+        "min": 10.20509,
+        "p25": 39.153746,
+        "median": 47.246935,
+        "p75": 51.24347875,
+        "max": 68.598274
+      },
+      "prediction_min_below_zero_count": 0,
+      "prediction_above_125_count": 0
+    },
+    "Selected TCN": {
+      "mae": 37.51954137,
+      "bias_pred_minus_actual": -33.286064110000005,
+      "residual_std_population": 31.746073008022496,
+      "overprediction_count": 18,
+      "underprediction_count": 82,
+      "exact_prediction_count": 0,
+      "actual_distribution": {
+        "count": 100,
+        "mean": 75.52,
+        "std_population": 41.555620558475596,
+        "min": 7.0,
+        "p25": 32.75,
+        "median": 86.0,
+        "p75": 112.25,
+        "max": 145.0
+      },
+      "predicted_distribution": {
+        "count": 100,
+        "mean": 42.233935890000005,
+        "std_population": 14.16405143400342,
+        "min": 6.487104,
+        "p25": 31.75950925,
+        "median": 45.641355000000004,
+        "p75": 53.229701750000004,
+        "max": 62.71851
+      },
+      "prediction_min_below_zero_count": 0,
+      "prediction_above_125_count": 0
+    }
+  },
+  "band_mae": {
+    "LSTM": {
+      "0\u201330": {
+        "count": 25,
+        "mae": 36.189227948
+      },
+      "31\u201360": {
+        "count": 14,
+        "mae": 27.402381642857144
+      },
+      "61\u2013100": {
+        "count": 28,
+        "mae": 22.525634785714285
+      },
+      "101\u2013125": {
+        "count": 22,
+        "mae": 7.8854060909090915
+      },
+      "Above 125": {
+        "count": 11,
+        "mae": 30.94231818181818
+      }
+    },
+    "XGBoost": {
+      "0\u201330": {
+        "count": 25,
+        "mae": 39.387188519999995
+      },
+      "31\u201360": {
+        "count": 14,
+        "mae": 27.91529292857143
+      },
+      "61\u2013100": {
+        "count": 28,
+        "mae": 10.309256892857144
+      },
+      "101\u2013125": {
+        "count": 22,
+        "mae": 17.686950681818185
+      },
+      "Above 125": {
+        "count": 11,
+        "mae": 45.23032218181818
+      }
+    },
+    "Baseline TCN": {
+      "0\u201330": {
+        "count": 25,
+        "mae": 17.20501048
+      },
+      "31\u201360": {
+        "count": 14,
+        "mae": 14.706529428571427
+      },
+      "61\u2013100": {
+        "count": 28,
+        "mae": 37.1986655
+      },
+      "101\u2013125": {
+        "count": 22,
+        "mae": 62.06792872727274
+      },
+      "Above 125": {
+        "count": 11,
+        "mae": 87.1184380909091
+      }
+    },
+    "Selected TCN": {
+      "0\u201330": {
+        "count": 25,
+        "mae": 10.662011999999999
+      },
+      "31\u201360": {
+        "count": 14,
+        "mae": 13.593495285714287
+      },
+      "61\u2013100": {
+        "count": 28,
+        "mae": 37.79570871428571
+      },
+      "101\u2013125": {
+        "count": 22,
+        "mae": 59.606008090909086
+      },
+      "Above 125": {
+        "count": 11,
+        "mae": 84.13480736363637
+      }
+    }
+  },
+  "selected_tcn_checkpoint": {
+    "path": "experiments\\tcn\\tcn_h32_d0.1_lr0.001_b64_cap125_s42\\best.pt",
+    "selection_name": "tcn_h32_d0.1_lr0.001_b64_cap125_s42",
+    "checkpoint_config_matches_selection": true,
+    "ids_match_raw_window_builder": true,
+    "labels_match_raw_window_builder": true,
+    "checkpoint_reproduction_matches_csv": true,
+    "max_abs_prediction_difference": 1.8640136687508857e-06
+  },
+  "split_and_target_audit": {
+    "validation_target_distribution_cap125": {
+      "count": 4070,
+      "mean": 86.3022113022113,
+      "std_population": 41.71565818270503,
+      "min": 0.0,
+      "p25": 50.0,
+      "median": 101.0,
+      "p75": 125.0,
+      "max": 125.0
+    },
+    "validation_prediction_distribution_selected_checkpoint": {
+      "count": 4070,
+      "mean": 87.08979807627875,
+      "std_population": 39.98117403174457,
+      "min": -4.238027095794678,
+      "p25": 54.44178009033203,
+      "median": 103.87407684326172,
+      "p75": 118.36769485473633,
+      "max": 163.33465576171875
+    },
+    "training_target_distribution_cap125": {
+      "count": 16561,
+      "mean": 86.95881891190146,
+      "std_population": 41.66110127117067,
+      "min": 0.0,
+      "p25": 51.0,
+      "median": 103.0,
+      "p75": 125.0,
+      "max": 125.0
+    },
+    "official_test_actual_rul_distribution": {
+      "count": 100,
+      "mean": 75.52,
+      "std_population": 41.555620558475596,
+      "min": 7.0,
+      "p25": 32.75,
+      "median": 86.0,
+      "p75": 112.25,
+      "max": 145.0
+    },
+    "validation_target_cap_max": 125.0,
+    "official_test_actual_max": 145.0,
+    "validation_cap125_fraction_at_125": 0.3857493857493858,
+    "test_fraction_above_125": 0.11,
+    "validation_mae_saved": 9.866835594177246,
+    "validation_mae_recomputed": 9.866835268753459,
+    "selected_test_mae_recomputed": 37.51954137,
+    "validation_to_test_mae_gap": 27.652705775822753,
+    "validation_and_test_input_protocol": "Validation NPZ uses sliding 30-cycle windows on engine-wise held-out training engines; official test uses one final 30-cycle window per test engine."
+  },
+  "scaler_audit": {
+    "feature_order_count": 18,
+    "saved_order_matches_preprocessor": true,
+    "ndarray_transform_warning_messages": [
+      "X does not have valid feature names, but StandardScaler was fitted with feature names"
+    ],
+    "test_window_builder_warning_types": [
+      "UserWarning"
+    ],
+    "test_window_builder_warning_count": 100,
+    "max_abs_ndarray_vs_dataframe_transform_difference": 0.0,
+    "numerically_equal_within_1e_12": true
+  },
+  "nasa_phm_implementation": {
+    "shared_helper_source": "def nasa_phm_score(actual, predicted):\n    \"\"\"Asymmetric NASA score: underestimation incurs steeper exponential cost.\"\"\"\n    d = np.asarray(predicted) - np.asarray(actual)\n    return float(np.where(d < 0, np.expm1(-d / 13), np.expm1(d / 10)).sum())",
+    "imports_shared_helper": {
+      "LSTM official evaluator": true,
+      "XGBoost evaluator": true,
+      "Baseline TCN evaluator": true,
+      "Selected TCN evaluator": true
+    },
+    "scores_recomputed_from_saved_predictions": {
+      "LSTM": 6779.127097252233,
+      "XGBoost": 4223.025461949442,
+      "Baseline TCN": 16230.316596246408,
+      "Selected TCN": 13976.263245014037
+    },
+    "saved_scores": {
+      "LSTM": 6779.12744140625,
+      "XGBoost": 4223.02490234375,
+      "Baseline TCN": 16230.3125,
+      "Selected TCN": 13976.2646484375
+    }
+  }
+}

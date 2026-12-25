@@ -1,0 +1,9 @@
+{
+  "split": "official_test",
+  "engines": 100,
+  "mae": 24.329261779785156,
+  "rmse": 31.084629826101857,
+  "r2": 0.44045907258987427,
+  "nasa_phm_score": 6779.12744140625,
+  "phm_score_definition": "sum(exp(-d/13)-1 if d<0 else exp(d/10)-1), d=prediction-actual"
+}

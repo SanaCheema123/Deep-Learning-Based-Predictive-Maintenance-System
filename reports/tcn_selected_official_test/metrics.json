@@ -1,0 +1,9 @@
+{
+  "mae": 37.5195426940918,
+  "rmse": 45.99755587511553,
+  "r2": -0.22520840167999268,
+  "nasa_phm_score": 13976.2646484375,
+  "split": "official_test_after_validation_selection",
+  "engines": 100,
+  "selected_experiment": "tcn_h32_d0.1_lr0.001_b64_cap125_s42"
+}

@@ -1,0 +1,166 @@
+{
+  "datasets": [
+    "FD001",
+    "FD002"
+  ],
+  "model_explanation_runs": 11,
+  "model_split_runs": [
+    {
+      "dataset": "FD001",
+      "model": "LSTM",
+      "split": "official_test"
+    },
+    {
+      "dataset": "FD001",
+      "model": "LSTM",
+      "split": "validation"
+    },
+    {
+      "dataset": "FD001",
+      "model": "TCN baseline",
+      "split": "official_test"
+    },
+    {
+      "dataset": "FD001",
+      "model": "TCN baseline",
+      "split": "validation"
+    },
+    {
+      "dataset": "FD001",
+      "model": "TCN selected",
+      "split": "official_test"
+    },
+    {
+      "dataset": "FD001",
+      "model": "TCN selected",
+      "split": "validation"
+    },
+    {
+      "dataset": "FD001",
+      "model": "XGBoost",
+      "split": "official_test"
+    },
+    {
+      "dataset": "FD001",
+      "model": "XGBoost",
+      "split": "validation"
+    },
+    {
+      "dataset": "FD002",
+      "model": "LSTM",
+      "split": "official_test"
+    },
+    {
+      "dataset": "FD002",
+      "model": "TCN",
+      "split": "official_test"
+    },
+    {
+      "dataset": "FD002",
+      "model": "XGBoost",
+      "split": "official_test"
+    }
+  ],
+  "official_test_labels_used": false,
+  "all_attributions_finite": true,
+  "all_predictions_preserved": true,
+  "all_checkpoints_unchanged": true,
+  "comparison": {
+    "common_top5_by_family": {
+      "LSTM": [
+        "sensor_11",
+        "sensor_4"
+      ],
+      "XGBoost": [
+        "sensor_11",
+        "sensor_4"
+      ],
+      "TCN": [
+        "sensor_12",
+        "sensor_15"
+      ]
+    },
+    "dataset_specific_top5_by_family": {
+      "LSTM": {
+        "FD001_top5_only": [
+          "sensor_13",
+          "sensor_14",
+          "sensor_7"
+        ],
+        "FD002_top5_only": [
+          "sensor_15",
+          "sensor_2",
+          "sensor_9"
+        ],
+        "FD001_top5": [
+          "sensor_11",
+          "sensor_13",
+          "sensor_14",
+          "sensor_4",
+          "sensor_7"
+        ],
+        "FD002_top5": [
+          "sensor_11",
+          "sensor_4",
+          "sensor_15",
+          "sensor_2",
+          "sensor_9"
+        ]
+      },
+      "XGBoost": {
+        "FD001_top5_only": [
+          "sensor_14",
+          "sensor_3",
+          "sensor_9"
+        ],
+        "FD002_top5_only": [
+          "sensor_15",
+          "sensor_2",
+          "sensor_8"
+        ],
+        "FD001_top5": [
+          "sensor_11",
+          "sensor_4",
+          "sensor_9",
+          "sensor_3",
+          "sensor_14"
+        ],
+        "FD002_top5": [
+          "sensor_11",
+          "sensor_15",
+          "sensor_4",
+          "sensor_2",
+          "sensor_8"
+        ]
+      },
+      "TCN": {
+        "FD001_top5_only": [
+          "sensor_13",
+          "sensor_14",
+          "sensor_8"
+        ],
+        "FD002_top5_only": [
+          "sensor_11",
+          "sensor_17",
+          "sensor_4"
+        ],
+        "FD001_top5": [
+          "sensor_12",
+          "sensor_14",
+          "sensor_13",
+          "sensor_8",
+          "sensor_15"
+        ],
+        "FD002_top5": [
+          "sensor_11",
+          "sensor_4",
+          "sensor_15",
+          "sensor_12",
+          "sensor_17"
+        ]
+      }
+    },
+    "comparison_uses": "sensor-normalized importance shares; FD001 v2 validation, FD002 audited existing v1 validation",
+    "causal_claim": false
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "protected_snapshot_files": 357,
+  "protected_files_unchanged": true,
+  "changed_files": [],
+  "missing_files": [],
+  "checkpoint_checks": {
+    "FD001/LSTM": {
+      "path": "models/lstm_fd001_best.pt",
+      "expected_sha256": "fc5289ec7a7e8318bc8f3f31e72bb1351da76df6a08cadafbccf5f96e85e46cb",
+      "actual_sha256": "fc5289ec7a7e8318bc8f3f31e72bb1351da76df6a08cadafbccf5f96e85e46cb",
+      "unchanged": true
+    },
+    "FD001/TCN baseline": {
+      "path": "models/tcn_fd001_best.pt",
+      "expected_sha256": "ddbb6e46f977ddf10617226c7272bb27cb3dd5d89b1aec5e777e08feb46d074b",
+      "actual_sha256": "ddbb6e46f977ddf10617226c7272bb27cb3dd5d89b1aec5e777e08feb46d074b",
+      "unchanged": true
+    },
+    "FD001/TCN selected": {
+      "path": "experiments/tcn/tcn_h32_d0.1_lr0.001_b64_cap125_s42/best.pt",
+      "expected_sha256": "cf39a8c6bdd2a16bc3fad03638f81ce998661455a11bae2454c7764da2574a05",
+      "actual_sha256": "cf39a8c6bdd2a16bc3fad03638f81ce998661455a11bae2454c7764da2574a05",
+      "unchanged": true
+    },
+    "FD001/XGBoost": {
+      "path": "models/xgboost_fd001.json",
+      "expected_sha256": "3151d3ae8d5a0ec6c992800fa27dc3d2e66ea4af8d356eac219e61ca1df0f1c6",
+      "actual_sha256": "3151d3ae8d5a0ec6c992800fa27dc3d2e66ea4af8d356eac219e61ca1df0f1c6",
+      "unchanged": true
+    },
+    "FD002/LSTM": {
+      "path": "models/FD002/lstm/best.pt",
+      "expected_sha256": "81f27527d9de875385ca2ade6a1c220b2ac67f0a2ac9039bb95d0d25ff42bd3b",
+      "actual_sha256": "81f27527d9de875385ca2ade6a1c220b2ac67f0a2ac9039bb95d0d25ff42bd3b",
+      "unchanged": true
+    },
+    "FD002/TCN": {
+      "path": "models/FD002/tcn/best.pt",
+      "expected_sha256": "a7838f0c1240feda18ffbcc2314aaa6492449a2ec8ad6c8eed1224f88a5d3dd0",
+      "actual_sha256": "a7838f0c1240feda18ffbcc2314aaa6492449a2ec8ad6c8eed1224f88a5d3dd0",
+      "unchanged": true
+    },
+    "FD002/XGBoost": {
+      "path": "models/FD002/xgboost/best.json",
+      "expected_sha256": "1799a1869eaea0b21c1dc1014fe72ad8f5b995b7c43c7f9c9503a7016cbe52d0",
+      "actual_sha256": "1799a1869eaea0b21c1dc1014fe72ad8f5b995b7c43c7f9c9503a7016cbe52d0",
+      "unchanged": true
+    }
+  },
+  "frozen_calibration_sha256": "8413fef8bc8dfb1e0f30a68b9c62b4ae5e19cf9d4873a3a58c8503d0a39dc38e",
+  "frozen_calibration_hash_valid": true,
+  "all_csv_numeric_values_finite": true,
+  "mc_dropout_repeatability_and_variation_confirmed": {
+    "FD001/LSTM": 1,
+    "FD001/TCN baseline": 8,
+    "FD001/TCN selected": 8,
+    "FD002/LSTM": 1,
+    "FD002/TCN": 8
+  },
+  "validation_phase_test_labels_loaded": false,
+  "test_phase_labels_loaded_only_after_calibration_frozen": true
+}

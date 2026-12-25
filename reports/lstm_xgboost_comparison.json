@@ -1,0 +1,37 @@
+{
+  "validation": {
+    "lstm": {
+      "split": "validation",
+      "mae": 9.801264762878418,
+      "rmse": 13.80710631133051,
+      "r2": 0.8904513120651245
+    },
+    "xgboost": {
+      "mae": 8.815930366516113,
+      "rmse": 12.12263449964215,
+      "r2": 0.9155507683753967,
+      "nasa_phm_score": 10928.78125,
+      "split": "validation"
+    }
+  },
+  "official_test": {
+    "lstm": {
+      "split": "official_test",
+      "engines": 100,
+      "mae": 24.329261779785156,
+      "rmse": 31.084629826101857,
+      "r2": 0.44045907258987427,
+      "nasa_phm_score": 6779.12744140625,
+      "phm_score_definition": "sum(exp(-d/13)-1 if d<0 else exp(d/10)-1), d=prediction-actual"
+    },
+    "xgboost": {
+      "mae": 25.50799560546875,
+      "rmse": 31.100680367733716,
+      "r2": 0.43988102674484253,
+      "nasa_phm_score": 4223.02490234375,
+      "split": "official_test",
+      "engines": 100
+    }
+  },
+  "protocol": "Both use the existing engine-wise split, 30-cycle input, clipped training targets, and one final window per official test engine. Metrics are read from saved artifacts; no test tuning."
+}

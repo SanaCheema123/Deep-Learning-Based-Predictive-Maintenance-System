@@ -1,0 +1,84 @@
+{
+  "split": "official_test",
+  "engines": 100,
+  "mae": 24.329261779785156,
+  "rmse": 31.084629826101857,
+  "r2": 0.44045907258987427,
+  "nasa_phm_score": 6779.12744140625,
+  "phm_score_definition": "sum(exp(-d/13)-1 if d<0 else exp(d/10)-1), d=prediction-actual",
+  "actual_rul_ranges": [
+    {
+      "range": "0-25",
+      "count": 19,
+      "mae": 36.748428194736846,
+      "rmse": 41.404284762080195,
+      "mean_signed_residual": 35.38067706842105
+    },
+    {
+      "range": "26-50",
+      "count": 14,
+      "mae": 33.3648555,
+      "rmse": 38.7352044747206,
+      "mean_signed_residual": 32.7291355
+    },
+    {
+      "range": "51-75",
+      "count": 10,
+      "mae": 29.5638129,
+      "rmse": 34.14128092108089,
+      "mean_signed_residual": 24.1520579
+    },
+    {
+      "range": "76-100",
+      "count": 24,
+      "mae": 19.08814891666667,
+      "rmse": 21.325088922485193,
+      "mean_signed_residual": 12.222077249999998
+    },
+    {
+      "range": "101-125",
+      "count": 22,
+      "mae": 7.8854060909090915,
+      "rmse": 12.944139938074654,
+      "mean_signed_residual": -3.72887190909091
+    },
+    {
+      "range": ">125",
+      "count": 11,
+      "mae": 30.94231818181818,
+      "rmse": 39.06987541271095,
+      "mean_signed_residual": -30.94231818181818
+    }
+  ],
+  "mean_signed_residual": 12.428905122999998,
+  "median_signed_residual": 12.1130735,
+  "overpredicted": 68,
+  "underpredicted": 32,
+  "residual_std_sample": 28.635229054230248,
+  "residual_quantiles": {
+    "0": -85.62657,
+    "0.25": -2.7874700000000026,
+    "0.5": 12.1130735,
+    "0.75": 29.630902499999994,
+    "1": 69.140625
+  },
+  "prediction_summary": {
+    "actual_rul": {
+      "mean": 75.52,
+      "median": 86.0,
+      "std": 41.76497009783111,
+      "min": 7.0,
+      "max": 145.0
+    },
+    "predicted_rul": {
+      "mean": 87.94890512299999,
+      "median": 98.6252225,
+      "std": 29.959288819768283,
+      "min": 7.7489333,
+      "max": 118.93236
+    }
+  },
+  "phm_check": "d=predicted-actual; underprediction d<0 uses expm1(-d/13), overprediction d>=0 uses expm1(d/10); implementation matches stated convention.",
+  "above_125_count": 11,
+  "above_125_mean_residual": -30.94231818181818
+}

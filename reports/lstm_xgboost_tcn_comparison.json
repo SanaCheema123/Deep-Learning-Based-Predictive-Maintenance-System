@@ -1,0 +1,52 @@
+{
+  "validation": {
+    "lstm": {
+      "split": "validation",
+      "mae": 9.801264762878418,
+      "rmse": 13.80710631133051,
+      "r2": 0.8904513120651245
+    },
+    "xgboost": {
+      "mae": 8.815930366516113,
+      "rmse": 12.12263449964215,
+      "r2": 0.9155507683753967,
+      "nasa_phm_score": 10928.78125,
+      "split": "validation"
+    },
+    "tcn": {
+      "mae": 10.92642879486084,
+      "rmse": 14.301712168382695,
+      "r2": 0.8824621438980103,
+      "nasa_phm_score": 16199.24609375,
+      "split": "validation"
+    }
+  },
+  "official_test": {
+    "lstm": {
+      "split": "official_test",
+      "engines": 100,
+      "mae": 24.329261779785156,
+      "rmse": 31.084629826101857,
+      "r2": 0.44045907258987427,
+      "nasa_phm_score": 6779.12744140625,
+      "phm_score_definition": "sum(exp(-d/13)-1 if d<0 else exp(d/10)-1), d=prediction-actual"
+    },
+    "xgboost": {
+      "mae": 25.50799560546875,
+      "rmse": 31.100680367733716,
+      "r2": 0.43988102674484253,
+      "nasa_phm_score": 4223.02490234375,
+      "split": "official_test",
+      "engines": 100
+    },
+    "tcn": {
+      "mae": 40.013763427734375,
+      "rmse": 47.89249078747236,
+      "r2": -0.3282362222671509,
+      "nasa_phm_score": 16230.3125,
+      "split": "official_test",
+      "engines": 100
+    }
+  },
+  "protocol": "Existing engine split and 30-cycle sequences; official predictions use one final window for each engine and shared PHM function."
+}

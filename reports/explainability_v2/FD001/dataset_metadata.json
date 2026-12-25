@@ -1,0 +1,123 @@
+{
+  "dataset": "FD001",
+  "feature_order": [
+    "setting_1",
+    "setting_2",
+    "setting_3",
+    "sensor_2",
+    "sensor_3",
+    "sensor_4",
+    "sensor_6",
+    "sensor_7",
+    "sensor_8",
+    "sensor_9",
+    "sensor_10",
+    "sensor_11",
+    "sensor_12",
+    "sensor_13",
+    "sensor_14",
+    "sensor_15",
+    "sensor_17",
+    "sensor_21"
+  ],
+  "mapping_audit": {
+    "sequence_generator": "src/data/generate_sequences.py::FEATURES",
+    "saved_validation_metadata": "reports/explainability/FD001/dataset_metadata.json",
+    "corrected_test_metadata": "reports/FD001/corrected_official_test/corrected_preprocessing_metadata.json",
+    "corrected_test_channels_verified": true,
+    "scaler_fitted_feature_order": [
+      "setting_1",
+      "setting_2",
+      "setting_3",
+      "sensor_2",
+      "sensor_3",
+      "sensor_4",
+      "sensor_6",
+      "sensor_7",
+      "sensor_8",
+      "sensor_9",
+      "sensor_11",
+      "sensor_12",
+      "sensor_13",
+      "sensor_14",
+      "sensor_15",
+      "sensor_17",
+      "sensor_20",
+      "sensor_21"
+    ],
+    "model_feature_order": [
+      "setting_1",
+      "setting_2",
+      "setting_3",
+      "sensor_2",
+      "sensor_3",
+      "sensor_4",
+      "sensor_6",
+      "sensor_7",
+      "sensor_8",
+      "sensor_9",
+      "sensor_10",
+      "sensor_11",
+      "sensor_12",
+      "sensor_13",
+      "sensor_14",
+      "sensor_15",
+      "sensor_17",
+      "sensor_21"
+    ],
+    "sensor_10_model_channel": 10,
+    "sensor_10_source": "raw by name; not scaler-fitted",
+    "sensor_20_source": "scaled but omitted from model input"
+  },
+  "validation_shape": [
+    4070,
+    30,
+    18
+  ],
+  "test_shape": [
+    100,
+    30,
+    18
+  ],
+  "official_test_labels_used": false,
+  "test_case_selection": {
+    "method": "Select distinct engines nearest to 10th, 50th, and 90th percentile of mean prediction across the dataset's existing models; actual RUL labels are not loaded or used.",
+    "quantile_targets": [
+      15.865611648559572,
+      96.20759963989258,
+      116.90966262817383
+    ],
+    "selected": [
+      {
+        "engine_id": 56,
+        "ensemble_mean_predicted_rul": 16.125070571899414,
+        "individual_model_predictions": {
+          "LSTM": 16.369325637817383,
+          "XGBoost": 18.19767951965332,
+          "TCN baseline": 10.178461074829102,
+          "TCN selected": 19.75481414794922
+        }
+      },
+      {
+        "engine_id": 27,
+        "ensemble_mean_predicted_rul": 96.9721450805664,
+        "individual_model_predictions": {
+          "LSTM": 90.6321792602539,
+          "XGBoost": 89.66155242919922,
+          "TCN baseline": 106.48744201660156,
+          "TCN selected": 101.1073989868164
+        }
+      },
+      {
+        "engine_id": 65,
+        "ensemble_mean_predicted_rul": 116.80919647216797,
+        "individual_model_predictions": {
+          "LSTM": 119.53461456298828,
+          "XGBoost": 118.24440002441406,
+          "TCN baseline": 113.78485107421875,
+          "TCN selected": 115.67290496826172
+        }
+      }
+    ]
+  }
+}

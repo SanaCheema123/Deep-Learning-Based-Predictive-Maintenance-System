@@ -1,0 +1,109 @@
+{
+  "dataset": "FD002",
+  "feature_order": [
+    "setting_1",
+    "setting_2",
+    "setting_3",
+    "sensor_1",
+    "sensor_2",
+    "sensor_3",
+    "sensor_4",
+    "sensor_5",
+    "sensor_6",
+    "sensor_7",
+    "sensor_8",
+    "sensor_9",
+    "sensor_10",
+    "sensor_11",
+    "sensor_12",
+    "sensor_13",
+    "sensor_14",
+    "sensor_15",
+    "sensor_16",
+    "sensor_17",
+    "sensor_18",
+    "sensor_19",
+    "sensor_20",
+    "sensor_21"
+  ],
+  "mapping_audit": {
+    "preprocessor_feature_order": [
+      "setting_1",
+      "setting_2",
+      "setting_3",
+      "sensor_1",
+      "sensor_2",
+      "sensor_3",
+      "sensor_4",
+      "sensor_5",
+      "sensor_6",
+      "sensor_7",
+      "sensor_8",
+      "sensor_9",
+      "sensor_10",
+      "sensor_11",
+      "sensor_12",
+      "sensor_13",
+      "sensor_14",
+      "sensor_15",
+      "sensor_16",
+      "sensor_17",
+      "sensor_18",
+      "sensor_19",
+      "sensor_20",
+      "sensor_21"
+    ],
+    "feature_order_json_matches": true,
+    "sequence_metadata_matches": true,
+    "existing_validation_xai_mapping_matches": true,
+    "saved_test_sequence_used": "data/processed/FD002/sequences/X_test.npy"
+  },
+  "validation_shape": [
+    10295,
+    30,
+    24
+  ],
+  "test_shape": [
+    259,
+    30,
+    24
+  ],
+  "official_test_labels_used": false,
+  "test_case_selection": {
+    "method": "Select distinct engines nearest to 10th, 50th, and 90th percentile of mean prediction across the dataset's existing models; actual RUL labels are not loaded or used.",
+    "quantile_targets": [
+      11.174027252197266,
+      84.33574676513672,
+      115.40169830322266
+    ],
+    "selected": [
+      {
+        "engine_id": 50,
+        "ensemble_mean_predicted_rul": 11.247599601745605,
+        "individual_model_predictions": {
+          "LSTM": 12.317712783813477,
+          "XGBoost": 8.148006439208984,
+          "TCN": 13.277076721191406
+        }
+      },
+      {
+        "engine_id": 25,
+        "ensemble_mean_predicted_rul": 84.33574676513672,
+        "individual_model_predictions": {
+          "LSTM": 86.55658721923828,
+          "XGBoost": 81.1280517578125,
+          "TCN": 85.3226089477539
+        }
+      },
+      {
+        "engine_id": 46,
+        "ensemble_mean_predicted_rul": 115.39010620117188,
+        "individual_model_predictions": {
+          "LSTM": 116.71769714355469,
+          "XGBoost": 118.07151794433594,
+          "TCN": 111.381103515625
+        }
+      }
+    ]
+  }
+}

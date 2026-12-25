@@ -1,0 +1,83 @@
+{
+  "dataset": "FD001",
+  "validation_windows": 4070,
+  "validation_engines": 20,
+  "input_shape": [
+    4070,
+    30,
+    18
+  ],
+  "raw_feature_order": [
+    "setting_1",
+    "setting_2",
+    "setting_3",
+    "sensor_2",
+    "sensor_3",
+    "sensor_4",
+    "sensor_6",
+    "sensor_7",
+    "sensor_8",
+    "sensor_9",
+    "sensor_10",
+    "sensor_11",
+    "sensor_12",
+    "sensor_13",
+    "sensor_14",
+    "sensor_15",
+    "sensor_17",
+    "sensor_21"
+  ],
+  "input_mapping_audit": {
+    "preprocessor_feature_order": [
+      "setting_1",
+      "setting_2",
+      "setting_3",
+      "sensor_2",
+      "sensor_3",
+      "sensor_4",
+      "sensor_6",
+      "sensor_7",
+      "sensor_8",
+      "sensor_9",
+      "sensor_11",
+      "sensor_12",
+      "sensor_13",
+      "sensor_14",
+      "sensor_15",
+      "sensor_17",
+      "sensor_20",
+      "sensor_21"
+    ],
+    "sequence_generator_feature_order": [
+      "setting_1",
+      "setting_2",
+      "setting_3",
+      "sensor_2",
+      "sensor_3",
+      "sensor_4",
+      "sensor_6",
+      "sensor_7",
+      "sensor_8",
+      "sensor_9",
+      "sensor_10",
+      "sensor_11",
+      "sensor_12",
+      "sensor_13",
+      "sensor_14",
+      "sensor_15",
+      "sensor_17",
+      "sensor_21"
+    ],
+    "orders_match": false,
+    "difference": "Sequence generator includes raw sensor_10 and omits preprocessor feature sensor_20; explanations follow actual sequence generator order."
+  },
+  "official_test_labels_loaded": false,
+  "global_ig_sample_count": 64,
+  "xgboost_shap_sample_count": 512,
+  "individual_case_engine_ids": [
+    1,
+    45,
+    91
+  ],
+  "attribution_method_limit": "Attributions describe model behavior relative to selected references; not causal evidence."
+}

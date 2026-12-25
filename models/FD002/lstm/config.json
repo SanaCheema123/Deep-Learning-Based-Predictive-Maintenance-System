@@ -1,0 +1,16 @@
+{
+  "dataset": "FD002",
+  "input_features": 24,
+  "sequence_length": 30,
+  "hidden_size": 64,
+  "num_layers": 1,
+  "dropout": 0.2,
+  "learning_rate": 0.001,
+  "batch_size": 128,
+  "max_epochs": 50,
+  "patience": 8,
+  "seed": 42,
+  "selection_metric": "validation_mse",
+  "best_epoch": 11,
+  "epochs_completed": 19
+}

@@ -1,0 +1,110 @@
+{
+  "calibration_factors": {
+    "50": 0.7193270980733351,
+    "80": 1.1354255008398213,
+    "90": 1.5250400846001027
+  },
+  "validation_interval_metrics": {
+    "50": {
+      "nominal_coverage": 0.5,
+      "empirical_coverage": 0.5002457002457003,
+      "mean_interval_width": 15.351340870684446,
+      "mean_interval_score": 26.51447334387158
+    },
+    "80": {
+      "nominal_coverage": 0.8,
+      "empirical_coverage": 0.8002457002457003,
+      "mean_interval_width": 24.231401741079267,
+      "mean_interval_score": 36.860869708015784
+    },
+    "90": {
+      "nominal_coverage": 0.9,
+      "empirical_coverage": 0.9002457002457003,
+      "mean_interval_width": 32.54626475613024,
+      "mean_interval_score": 44.76406812785447
+    }
+  },
+  "error_threshold_p75": 11.908888339996338,
+  "validation_uncertainty_relationship": {
+    "spearman_uncertainty_absolute_error": 0.6359196571770691,
+    "error_detection_threshold_from_validation_abs_error_p75": 11.908888339996338,
+    "error_detection_auroc": 0.8401273795147374,
+    "risk_coverage_curve": [
+      {
+        "retained_fraction": 0.1,
+        "mae": 2.53344870258022
+      },
+      {
+        "retained_fraction": 0.2,
+        "mae": 3.1911664228767376
+      },
+      {
+        "retained_fraction": 0.3,
+        "mae": 3.501029918859671
+      },
+      {
+        "retained_fraction": 0.4,
+        "mae": 4.0696151887755425
+      },
+      {
+        "retained_fraction": 0.5,
+        "mae": 4.62467053985127
+      },
+      {
+        "retained_fraction": 0.6,
+        "mae": 5.259914726531476
+      },
+      {
+        "retained_fraction": 0.7,
+        "mae": 6.068837970463842
+      },
+      {
+        "retained_fraction": 0.8,
+        "mae": 7.05531826088118
+      },
+      {
+        "retained_fraction": 0.9,
+        "mae": 8.001400547082262
+      },
+      {
+        "retained_fraction": 1.0,
+        "mae": 8.815929726066402
+      }
+    ],
+    "risk_coverage_area_trapezoid": 4.744664278964529
+  },
+  "model_method_details": {
+    "method": "K-nearest validation residual scale (K=30), leave-one-out for calibration rows",
+    "uncertainty_scale_assumption": "Nearby deterministic XGBoost predictions have locally comparable residual scale; not a probabilistic guarantee."
+  },
+  "uncertainty_scale_definition": "K-nearest validation residual RMS scale",
+  "dataset": "FD001",
+  "model": "XGBoost",
+  "checkpoint": "models/xgboost_fd001.json",
+  "checkpoint_sha256": "3151d3ae8d5a0ec6c992800fa27dc3d2e66ea4af8d356eac219e61ca1df0f1c6",
+  "validation_samples": 4070,
+  "validation_engine_count": 20,
+  "calibration_uses_validation_only": true,
+  "official_test_labels_loaded": false,
+  "checkpoint_details": null,
+  "uncalibrated_reference_interval_metrics": {
+    "50": {
+      "nominal_coverage": 0.5,
+      "empirical_coverage": 0.4651105651105651,
+      "mean_interval_width": 14.394455726422692,
+      "mean_interval_score": 26.56638519314327
+    },
+    "80": {
+      "nominal_coverage": 0.8,
+      "empirical_coverage": 0.842997542997543,
+      "mean_interval_width": 27.349915006851468,
+      "mean_interval_score": 36.92797179102797
+    },
+    "90": {
+      "nominal_coverage": 0.9,
+      "empirical_coverage": 0.9208845208845209,
+      "mean_interval_width": 35.10323582156831,
+      "mean_interval_score": 45.02914724404746
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "mae": 40.013763427734375,
+  "rmse": 47.89249078747236,
+  "r2": -0.3282362222671509,
+  "nasa_phm_score": 16230.3125,
+  "split": "official_test",
+  "engines": 100,
+  "prediction_summary": {
+    "mean": 44.08084699,
+    "std_sample": 12.58241743667392,
+    "min": 10.20509,
+    "max": 68.598274
+  },
+  "residual_summary": {
+    "mean_bias": -31.43915301,
+    "std_sample": 36.31053689927964,
+    "quantiles": {
+      "0": -106.169666,
+      "0.25": -62.28352425,
+      "0.5": -35.092282999999995,
+      "0.75": -3.3042517499999997,
+      "1": 41.153355
+    }
+  },
+  "overprediction_count": 23,
+  "underprediction_count": 77,
+  "actual_rul_ranges": [
+    {
+      "range": "0-25",
+      "count": 19,
+      "mae": 20.47697093,
+      "rmse": 24.112984098487154,
+      "mean_bias": 18.873381684210525
+    },
+    {
+      "range": "26-50",
+      "count": 14,
+      "mae": 11.198702975714285,
+      "rmse": 13.358033091300898,
+      "mean_bias": -3.92923692857143
+    },
+    {
+      "range": "51-75",
+      "count": 10,
+      "mae": 14.413740570000002,
+      "rmse": 15.280841429103171,
+      "mean_bias": -13.610536299999998
+    },
+    {
+      "range": "76-100",
+      "count": 24,
+      "mae": 41.149901,
+      "rmse": 42.10340415199987,
+      "mean_bias": -41.14990091666667
+    },
+    {
+      "range": "101-125",
+      "count": 22,
+      "mae": 62.06792840909091,
+      "rmse": 62.63437016946546,
+      "mean_bias": -62.06792872727274
+    },
+    {
+      "range": ">125",
+      "count": 11,
+      "mae": 87.11843527272728,
+      "rmse": 87.71674954945658,
+      "mean_bias": -87.1184380909091
+    }
+  ],
+  "checkpoint_validation_best_epoch_by_history": 11,
+  "checkpoint_config": {
+    "epochs": 50,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "hidden_channels": 32,
+    "num_levels": 4,
+    "kernel_size": 3,
+    "dropout": 0.2,
+    "patience": 8
+  },
+  "same_official_ids_as_lstm": true,
+  "same_official_ids_as_xgboost": true,
+  "same_official_labels_as_lstm": true,
+  "same_official_labels_as_xgboost": true
+}

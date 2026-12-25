@@ -1,0 +1,10 @@
+{
+  "split": "validation",
+  "samples": 10295,
+  "mae": 12.934418678283691,
+  "rmse": 16.764055873682164,
+  "r2": 0.8390228748321533,
+  "nasa_phm_score": 61055.7109375,
+  "best_epoch": 9,
+  "checkpoint": "models\\FD002\\tcn\\best.pt"
+}

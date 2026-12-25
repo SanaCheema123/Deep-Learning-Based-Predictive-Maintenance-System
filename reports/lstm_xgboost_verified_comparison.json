@@ -1,0 +1,72 @@
+{
+  "verification": {
+    "official_test_engines": 100,
+    "same_engine_ids": true,
+    "same_actual_rul_labels": true,
+    "warning_cause": "StandardScaler was fitted with named feature columns but test code passes an ndarray; names are unavailable at transform. Feature order is explicitly preprocessor[feature_columns], so this warning alone does not indicate a feature-order mismatch."
+  },
+  "scaler": {
+    "artifact": "data/processed/fd001_preprocessor.joblib",
+    "fit_scope": "src/data/preprocess_dataset.py calls fit_transform on train_df only, then transform on val_df; official test evaluator reuses this scaler and does not fit."
+  },
+  "feature_extraction": "Validation uses existing 30-cycle sequence NPZ; official test uses the last 30 ordered cycles per engine, same 18 columns and fitted scaler. XGBoost creates 108 features (latest/mean/std/min/max/slope for each input).",
+  "phm": "XGBoost evaluator imports nasa_phm_score from evaluate_fd001_test.py, identical to LSTM evaluator: d=predicted-actual; expm1(-d/13) for d<0, expm1(d/10) otherwise; sum over samples.",
+  "validation": {
+    "lstm": {
+      "split": "validation",
+      "mae": 9.801264762878418,
+      "rmse": 13.80710631133051,
+      "r2": 0.8904513120651245
+    },
+    "xgboost": {
+      "mae": 8.815930366516113,
+      "rmse": 12.12263449964215,
+      "r2": 0.9155507683753967,
+      "nasa_phm_score": 10928.78125,
+      "split": "validation"
+    }
+  },
+  "official_test": {
+    "lstm": {
+      "split": "official_test",
+      "engines": 100,
+      "mae": 24.329261779785156,
+      "rmse": 31.084629826101857,
+      "r2": 0.44045907258987427,
+      "nasa_phm_score": 6779.12744140625,
+      "phm_score_definition": "sum(exp(-d/13)-1 if d<0 else exp(d/10)-1), d=prediction-actual",
+      "mean_signed_residual": 12.428905122999998,
+      "median_signed_residual": 12.1130735,
+      "std_sample": 28.635229054230248,
+      "overpredicted": 68,
+      "underpredicted": 32,
+      "residual_quantiles": {
+        "0": -85.62657,
+        "0.25": -2.7874700000000026,
+        "0.5": 12.1130735,
+        "0.75": 29.630902499999994,
+        "1": 69.140625
+      }
+    },
+    "xgboost": {
+      "mae": 25.50799560546875,
+      "rmse": 31.100680367733716,
+      "r2": 0.43988102674484253,
+      "nasa_phm_score": 4223.02490234375,
+      "split": "official_test",
+      "engines": 100,
+      "mean_signed_residual": 4.9439712600000005,
+      "median_signed_residual": 2.442892999999998,
+      "std_sample": 30.85989195709901,
+      "overpredicted": 52,
+      "underpredicted": 48,
+      "residual_quantiles": {
+        "0": -58.71037,
+        "0.25": -15.513727250000006,
+        "0.5": 2.442892999999998,
+        "0.75": 26.4967975,
+        "1": 62.864580000000004
+      }
+    }
+  }
+}
